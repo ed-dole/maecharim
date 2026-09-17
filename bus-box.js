@@ -2,7 +2,7 @@
   'use strict';
 
   const BUS_WEB_APP_URL =
-    'https://script.google.com/macros/s/AKfycbwnwWu2oaPUU_UUvaYtP0yP4O6cEfZ23N5vUndfFTNbJgpGWaoJaX6yZ6on7MNk2j_1/exec';
+    window.APP_CONFIG.EXEC_URL;
   const BUS_API_URL = BUS_WEB_APP_URL + '?mode=bus';
 
   let busItems = [];

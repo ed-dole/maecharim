@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const API_URL = 'https://script.google.com/macros/s/AKfycbwnwWu2oaPUU_UUvaYtP0yP4O6cEfZ23N5vUndfFTNbJgpGWaoJaX6yZ6on7MNk2j_1/exec';
+  const API_URL = window.APP_CONFIG.EXEC_URL;
   const EDITOR = 'contact';
 
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
@@ -13,7 +13,7 @@
   }[char]));
 
   function adminToken() {
-    return sessionStorage.getItem('mysiteAdminToken') || '';
+    return sessionStorage.getItem('LP360:DISTRICT:mysiteAdminToken') || '';
   }
 
   async function api(mode, extra = {}) {

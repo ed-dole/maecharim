@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const API_URL = 'https://script.google.com/macros/s/AKfycbwnwWu2oaPUU_UUvaYtP0yP4O6cEfZ23N5vUndfFTNbJgpGWaoJaX6yZ6on7MNk2j_1/exec?mode=facebook';
+  const API_URL = window.APP_CONFIG.EXEC_URL + '?mode=facebook';
   const PAGE_SIZE = 4;
   const state = { items: [], filteredItems: [], page: 0 };
 
@@ -70,7 +70,7 @@
     )].sort((a,b) => a.localeCompare(b,'th'));
 
     select.innerHTML =
-      '<option value="">ทุกพื้นที่</option>' +
+      '<option value="">ทั้งหมด</option>' +
       areas.map(area => `<option value="${esc(area)}">${esc(area)}</option>`).join('');
   }
 

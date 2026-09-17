@@ -3,6 +3,7 @@
 <head>
   
   <meta charset="UTF-8">
+  <script src="app-config.js?v=20260917-1"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -1539,7 +1540,7 @@ main > .section:first-child {
   </div>
 
   <script>
-    const APP_URL = 'https://script.google.com/macros/s/AKfycbwnwWu2oaPUU_UUvaYtP0yP4O6cEfZ23N5vUndfFTNbJgpGWaoJaX6yZ6on7MNk2j_1/exec';
+    const APP_URL = window.APP_CONFIG.EXEC_URL;
    let appData = {
   settings: {},
   sources: [],
@@ -1650,7 +1651,7 @@ let detailSlideCount = 0;
       return qrCodeLibraryPromise_;
     }
 
-    const LEARNING_PAGE_CACHE_VERSION = 'learning-page-fast-v3';
+    const LEARNING_PAGE_CACHE_VERSION = 'LP360:DISTRICT:learning-page-fast-v3';
     const LEARNING_PAGE_CACHE_MAX_AGE = 24 * 60 * 60 * 1000;
 
     function learningCacheKey_(suffix) {
@@ -2625,10 +2626,10 @@ function updateStats() {
     }
 
     function getSessionId() {
-      let id = localStorage.getItem('learning_session_id');
+      let id = localStorage.getItem('LP360:DISTRICT:learning_session_id');
       if (!id) {
         id = 'SS-' + Date.now() + '-' + Math.random().toString(36).slice(2);
-        localStorage.setItem('learning_session_id', id);
+        localStorage.setItem('LP360:DISTRICT:learning_session_id', id);
       }
       return id;
     }
