@@ -172,7 +172,7 @@
       SITE_TYPE: "LIBRARY",
       SEO_TITLE: "ห้องสมุดประชาชนอำเภอแม่จริม",
       SEO_DESCRIPTION: "ห้องสมุดประชาชนอำเภอแม่จริม",
-      MAIN_EXEC_URL: "",
+      MAIN_EXEC_URL: "https://script.google.com/macros/s/AKfycbzE1cxdpbUbXqqgn0hIJi0SHnjP4kX3VNCPcBedAnUK0HGzJ8zg0IrTrd_Rbfrf_rvvkg/exec",
       STUDENT_PROFILE_EXEC_URL: "",
       CACHE_PREFIX: "LP360:LIBRARY:MAECHARIM-LIBRARY:",
     }),
