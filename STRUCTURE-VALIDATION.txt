@@ -1,0 +1,17 @@
+LP360 FAST V5.1 — Mae Charim
+Date: 2026-12-29
+PASS 13 configured websites: 1 district, 11 tambol/center, 1 library
+PASS 11 numbered user iframe pages (user/1.html through user/11.html)
+PASS 12 distinct Apps Script /exec URLs exactly match Excel; no old deployment URLs
+PASS MAIN_EXEC_URL = Excel F; Student Profile and numbered User EXEC_URL = Excel E
+PASS MAIN_EXEC_URL blank for all 11 tambol/center websites and library; library profile blank
+PASS Temporary folder names user1–user11 (Excel D2:D12 blank)
+PASS User1 all SEO and endpoints intentionally blank; blank User iframe reports missing config
+PASS 24 static SEO title/description and Open Graph records match Excel, including blank user1
+PASS Site and endpoint detection at host root and GitHub Pages project subpath
+PASS Cache prefixes unique across 13 sites; snapshots start as null
+PASS 347 HTML files checked: no missing local JS/CSS references
+PASS Node syntax checks across 148 distinct JS/MJS files
+PASS tools/build-public-home.mjs --check: 13/13
+PASS No original domain/CNAME or old auxiliary endpoints
+No live Apps Script requests, browser rendering or GitHub Pages deployment performed.
